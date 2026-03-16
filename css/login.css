@@ -1,0 +1,110 @@
+/* Configurações específicas da página de Login */
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Ajustamos para rgba(255, 255, 255, 0.9) para um efeito claro de marca d'água */
+    background: url('../img/logo2.png'); 
+    background-size: 100%; /* Tamanho do logo no fundo */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f0f4f8; /* Cor de fundo caso a imagem falhe */
+}
+
+/* Estilo extra para o campo de seleção (dropdown) */
+.select-field {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    background: transparent;
+    font-family: 'Georgia', serif;
+    color: #666;
+    outline: none;
+    cursor: pointer;
+}
+
+.select-field:focus {
+    border-bottom-color: #003366;
+    color: #333;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.login-card {
+    background: rgba(220, 220, 240, 0.856);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+.login-card h2 {
+    color: #003366;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-bottom-color: #003366;
+}
+
+.btn-entrar {
+    width: 100%;
+    padding: 12px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+    background-color: #00509d;
+}
+
+.login-footer-links {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.login-footer-links a {
+    color: #003366;
+    text-decoration: none;
+}
+
+.login-footer-links a:hover {
+    text-decoration: underline;
+}

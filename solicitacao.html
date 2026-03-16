@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Solicitar Especialista - Ética de Dados</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css"> </head>
+<body class="login-page">
+
+    <div class="login-card" style="max-width: 500px;">
+        <h2>Solicitar Especialista</h2>
+        <p>Preencha os dados abaixo para nossa análise:</p>
+        
+        <form action="#" method="POST">
+            <div class="input-group">
+                <input type="text" placeholder="Nome da Empresa" required>
+            </div>
+            <div class="input-group">
+                <select style="width: 100%; padding: 10px; border: none; border-bottom: 2px solid #ddd;" required>
+                    <option value="">Selecione o Assunto</option>
+                    <option value="Auditoria">Auditoria LGPD</option>
+                    <option value="Gestao">Gestão de Consentimento</option>
+                    <option value="Treinamento">Treinamento de Equipe</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <textarea placeholder="Descreva brevemente seu desafio ético" style="width: 100%; border: none; border-bottom: 2px solid #ddd;"></textarea>
+            </div>
+            
+            <button type="submit" class="btn-entrar">Enviar Solicitação</button>
+        </form>
+    </div>
+
+</body>
+</html>

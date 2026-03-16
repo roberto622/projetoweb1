@@ -1,0 +1,129 @@
+/* 1. Configurações Globais */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+   background-image: url('../img/logo2.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. Cabeçalho e Navegação */
+header {
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.logo-header {
+    max-width: 300px;
+    height: auto;
+    margin-top: 20px;
+}
+
+nav {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a.btn-nav {
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a.btn-nav:hover {
+    background-color: #00509d;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* 3. Layout de Colunas */
+.conteudo-principal {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+main { flex: 3; }
+aside { flex: 1; }
+
+/* 4. Estilo de Cards */
+article, section, aside > section {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 5. Elementos Específicos */
+.detalhe-conteudo {
+    padding: 15px;
+    background-color: #f1faff;
+    border-left: 5px solid #003366;
+    margin-top: 15px;
+    border-radius: 0 5px 5px 0;
+}
+
+.lista-certificacoes {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-certificacoes li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.emoji-grande {
+    font-size: 1.8rem;
+    min-width: 35px;
+}
+
+.imagem-selo {
+    width: 40px;
+    height: 40px;
+}
+
+.img-sidebar {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* 6. Responsividade */
+@media (max-width: 768px) {
+    .conteudo-principal { flex-direction: column; padding: 20px; }
+    main, aside { flex: none; width: 100%; }
+}
+
+footer {
+    background-color: #F1F3F5;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9rem;
+    color: #444;
+}

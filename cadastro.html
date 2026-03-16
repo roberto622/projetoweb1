@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - Ética de Dados</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+
+    <div class="login-container">
+        <div class="login-card" style="max-width: 450px;">
+            <h2>Ética de Dados</h2>
+            <p class="subtitle">Crie sua conta profissional</p>
+            
+            <form action="login.html" method="GET">
+                <div class="input-group">
+                    <input type="text" name="nome" placeholder="Nome Completo" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" name="email" placeholder="E-mail Corporativo" required>
+                </div>
+
+                <div class="input-group">
+                    <select name="setor" class="select-field" required>
+                        <option value="" disabled selected>Setor de Atuação</option>
+                        <option value="tecnologia">Tecnologia 💻</option>
+                        <option value="saude">Saúde 🏥</option>
+                        <option value="financas">Finanças ⚖️</option>
+                        <option value="industria">Indústria 🏗️</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" name="password" placeholder="Crie uma Senha" required>
+                </div>
+                
+                <a href="login.html" class="btn-entrar" style="text-decoration: none; display: block;">Finalizar Cadastro</a>
+            </form>
+            
+            <div class="login-footer-links">
+                <p>Já tem conta? <a href="login.html">Faça Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ética de Dados. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
